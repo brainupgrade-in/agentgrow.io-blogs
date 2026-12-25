@@ -101,7 +101,7 @@
         <h3>Option A &mdash; Platform Default (Recommended) <span class="tag">Zero Setup</span></h3>
         <p>AgentGrow provides a shared email sending infrastructure powered by <strong>AWS Simple Email Service (SES)</strong>. Your agent sends from a verified <code>@agentgrow.io</code> address on your behalf. No SMTP credentials, no domain verification, no configuration required.</p>
         <ul style="margin-top:0.75rem;">
-          <li>Sending domain is already warmed up and verified with Bing, Google, and major ISPs</li>
+          <li>The sending domain is already set up, so there is nothing to configure</li>
           <li>SPF, DKIM, and DMARC records are pre-configured</li>
           <li>You are live in seconds &mdash; just click <strong>Use platform email service</strong> and save</li>
           <li>Best for teams that do not have a business email domain set up yet</li>
@@ -150,7 +150,7 @@
       </div>
       <p>Click <strong>Save &amp; Restart Agent</strong>. Your agent will restart in about 30 seconds and immediately have email sending capability. No further action needed.</p>
 
-      <div class="callout">When using the platform default, your agent sends from <code>agent@agentgrow.io</code>. Recipients can reply to this address and you will receive the replies forwarded to your registered email.</div>
+      <div class="callout">When using the platform default, your agent sends from <code>agent@agentgrow.io</code>. You are on Cc and Reply-To, so replies land in your own inbox.</div>
 
       <hr class="section-divider">
 
@@ -240,10 +240,10 @@
       <p>Your agent automatically pulls context from your CRM to personalise emails &mdash; company name, industry, prospect role, and any notes you have added. Make sure your CRM data is filled in for the prospects you want to reach. The more context the agent has, the more relevant the outreach.</p>
 
       <h3>Keep subject lines clear and honest</h3>
-      <p>Avoid clickbait subject lines. Your agent is trained to write subject lines that accurately reflect the email content. This improves open rates long-term and keeps your domain reputation healthy. Misleading subject lines are a violation of most anti-spam laws (CAN-SPAM, GDPR, India&rsquo;s DPDPA).</p>
+      <p>Avoid clickbait subject lines. Your agent is trained to write subject lines that accurately reflect the email content. Honest subject lines help protect your domain's reputation. Misleading subject lines can also break anti-spam law, so check the rules for the countries you send to.</p>
 
       <h3>Include an unsubscribe link</h3>
-      <p>Your agent automatically appends a plain-text unsubscribe line to all marketing emails. Do not remove this &mdash; it is legally required in most jurisdictions. Prospects who unsubscribe are automatically flagged in your CRM so the agent does not contact them again.</p>
+      <p>AgentGrow adds an unsubscribe link to each outreach email. Many anti-spam laws require one. A prospect who unsubscribes is flagged in your CRM and gets no more email from your agent.</p>
 
       <h3>Review your first campaign</h3>
       <p>Your agent submits outreach emails for your approval in the dashboard before sending. Review the tone, messaging, and target list.</p>
